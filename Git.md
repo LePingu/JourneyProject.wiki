@@ -7,3 +7,7 @@
 - Revert all branch to a specific point:
 
 `git reset --hard <commit-hash>`
+
+- Look at historic of changes:
+
+`git reflogs`
